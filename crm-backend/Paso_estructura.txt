@@ -1,0 +1,14 @@
+ desde poerShell pararnos en la carpeta siguiente:
+cd "C:\Users\RONALD PONCE\Proyecto_Angular\crm-backend"
+
+Parados en esta carpeta:
+PS C:\Users\RONALD PONCE\Proyecto_Angular\crm-backend>
+Ejecutemos:
+Get-ChildItem -Recurse -File |
+>> Where-Object { $_.FullName -notmatch '\\node_modules\\' } |
+>> ForEach-Object { $_.FullName.Replace((Get-Location).Path + '\','') } |
+>> Out-File estructura.txt
+PS C:\Users\RONALD PONCE\Proyecto_Angular\crm-backend>
+
+Dara como resultado el archivo del proyecto en txt
+
