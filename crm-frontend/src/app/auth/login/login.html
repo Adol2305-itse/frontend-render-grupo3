@@ -1,0 +1,16 @@
+<h2>Login</h2>
+
+<input
+  [(ngModel)]="form.email"
+  name="email"
+  placeholder="Email"
+/>
+
+<input
+  [(ngModel)]="form.password"
+  name="password"
+  type="password"
+  placeholder="Password"
+/>
+
+<button (click)="login()">Ingresar</button>
